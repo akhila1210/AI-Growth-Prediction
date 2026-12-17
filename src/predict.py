@@ -41,6 +41,6 @@ def predict_index(user_values, year, region, income_group, regulation_stage, mod
     """Predict the AI Growth Index (0-100) for one country-year."""
     if model is None:
         model = load_model()
-        X = build_input_row(user_values, year, region, income_group, regulation_stage, feature_cols, defaults)
-        prediction = float(model.predict(X) [0])
-        return round(min(max(prediction, 0), 100), 2)
+    X = build_input_row(user_values, year, region, income_group, regulation_stage, feature_cols, defaults)
+    prediction = float(model.predict(X)[0])
+    return round(min(max(prediction, 0), 100), 2)
