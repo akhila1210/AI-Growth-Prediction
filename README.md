@@ -84,7 +84,7 @@ Developed with Python 3.15.2 on Windows.
 
 ```bash
 # 1. get the project and open its folder
-git clone https://github.com/YOUR-USERNAME/ai-growth-prediction.git
+git clone https://github.com/akhila1210/ai-growth-prediction.git
 cd ai-growth-prediction
 
 # 2. create and activate a virtual environment
